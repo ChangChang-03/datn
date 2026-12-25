@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đề nghe tiếng Anh mẫu · StudyOnline</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4f6f2;
+      --ink: #172822;
+      --muted: #495d54;
+      --accent: #155c48;
+      --line: #d9e2db;
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100%, 52rem); margin: auto; padding: 2rem 1rem 4rem; }
+    header a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    h1 { font-size: clamp(2rem, 6vw, 3.25rem); letter-spacing: -.04em; line-height: 1.1; margin: .55rem 0; }
+    header p, #audio-status { color: var(--muted); }
+    section, fieldset, details, #result {
+      background: #fff; border: 1px solid var(--line); border-radius: 1rem;
+    }
+    section, details, #result { padding: 1rem 1.2rem; margin-block: 1rem; }
+    h2 { font-size: 1.2rem; margin: 0 0 .7rem; }
+    p, dd { line-height: 1.55; }
+    .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+    button {
+      border: 1px solid var(--accent); border-radius: .7rem; min-height: 2.75rem;
+      padding: .55rem .95rem; color: var(--accent); background: #fff;
+      font: inherit; font-weight: 700; cursor: pointer;
+    }
+    button.primary { color: #fff; background: var(--accent); }
+    button:disabled { opacity: .5; cursor: default; }
+    button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible {
+      outline: 3px solid #83530d; outline-offset: 3px;
+    }
+    #audio-status { margin-bottom: 0; }
+    fieldset { min-width: 0; padding: .5rem 1rem .85rem; margin: 1.15rem 0; }
+    legend { padding: 0 .35rem; font-weight: 750; }
+    label {
+      display: flex; gap: .65rem; align-items: center;
+      min-height: 2.75rem; padding: .25rem .55rem; border-radius: .6rem; cursor: pointer;
+    }
+    label:has(input:checked) { background: #e8f4ee; }
+    label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
+    input { accent-color: var(--accent); flex-shrink: 0; }
+    .feedback { color: #344c3f; margin: .4rem .55rem 0; }
+    summary { cursor: pointer; font-weight: 750; }
+    dt { font-weight: 750; margin-top: .85rem; }
+    dd { margin: .15rem 0 0; }
+    @media (min-width: 42rem) { main { padding-top: 3.5rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="/">StudyOnline</a>
+      <h1>Đổi lịch họp</h1>
+      <p>Đề nghe tiếng Anh trung cấp · 5 câu</p>
+    </header>
+
+    <section aria-labelledby="audio-title">
+      <h2 id="audio-title">Nghe đoạn hội thoại</h2>
+      <div class="actions">
+        <button class="primary" type="button" id="play">▶ Nghe từ đầu</button>
+        <button type="button" id="stop" disabled>Dừng</button>
+      </div>
+      <p id="audio-status" role="status">Bạn có thể nghe lại trước khi nộp bài.</p>
+    </section>
+
+    <form id="quiz">
+      <fieldset>
+        <legend lang="en">1. Why does Alex want to change the meeting?</legend>
+        <label><input type="radio" name="q1" value="a" required><span lang="en">The survey is not ready.</span></label>
+        <label><input type="radio" name="q1" value="b"><span lang="en">The sales team needs the room.</span></label>
+        <label><input type="radio" name="q1" value="c"><span lang="en">Mai has another meeting.</span></label>
+        <p class="feedback" hidden></p>
+      </fieldset>
+      <fieldset>
+        <legend lang="en">2. When is the new meeting?</legend>
+        <label><input type="radio" name="q2" value="a" required><span lang="en">Tuesday at 10 a.m.</span></label>
+        <label><input type="radio" name="q2" value="b"><span lang="en">Wednesday at 12 p.m.</span></label>
+        <label><input type="radio" name="q2" value="c"><span lang="en">Wednesday at 2 p.m.</span></label>
+        <p class="feedback" hidden></p>
+      </fieldset>
+      <fieldset>
+        <legend lang="en">3. Where will they meet?</legend>
+        <label><input type="radio" name="q3" value="a" required><span lang="en">Online.</span></label>
+        <label><input type="radio" name="q3" value="b"><span lang="en">In the original meeting room.</span></label>
+        <label><input type="radio" name="q3" value="c"><span lang="en">In a different meeting room.</span></label>
+        <p class="feedback" hidden></p>
+      </fieldset>
+      <fieldset>
+        <legend lang="en">4. Who will send the new calendar invitation?</legend>
+        <label><input type="radio" name="q4" value="a" required><span lang="en">Mai.</span></label>
+        <label><input type="radio" name="q4" value="b"><span lang="en">Alex.</span></label>
+        <label><input type="radio" name="q4" value="c"><span lang="en">The sales team.</span></label>
+        <p class="feedback" hidden></p>
+      </fieldset>
+      <fieldset>
+        <legend lang="en">5. What will Mai send before noon on Wednesday?</legend>
+        <label><input type="radio" name="q5" value="a" required><span lang="en">A new calendar invitation.</span></label>
+        <label><input type="radio" name="q5" value="b"><span lang="en">The minutes from the last meeting.</span></label>
+        <label><input type="radio" name="q5" value="c"><span lang="en">The survey summary.</span></label>
+        <p class="feedback" hidden></p>
+      </fieldset>
+      <div class="actions">
+        <button class="primary" type="submit" id="submit">Nộp bài</button>
+        <button type="button" id="retry" hidden>Làm lại</button>
+      </div>
+    </form>
+
+    <div id="result" tabindex="-1" role="status" hidden></div>
+    <details id="transcript" hidden>
+      <summary>Kịch bản đoạn nghe</summary>
+      <dl lang="en">
+        <dt>Mai</dt><dd>Hi, Alex. Are we still meeting on Tuesday at ten to review the new customer survey?</dd>
+        <dt>Alex</dt><dd>The sales team needs the room on Tuesday. Could we move our meeting to Wednesday at two in the afternoon?</dd>
+        <dt>Mai</dt><dd>Wednesday at two works for me. Let's meet online instead of booking another room.</dd>
+        <dt>Alex</dt><dd>Sounds good. I'll send the new calendar invitation this afternoon.</dd>
+        <dt>Mai</dt><dd>Great. I'll email the survey summary to everyone before noon on Wednesday, so they have time to read it.</dd>
+        <dt>Alex</dt><dd>Thanks. Let's keep the meeting to thirty minutes.</dd>
+      </dl>
+    </details>
+  </main>
+
+  <script>
+    const audio = window.speechSynthesis;
+    const playButton = document.querySelector('#play');
+    const stopButton = document.querySelector('#stop');
+    const audioStatus = document.querySelector('#audio-status');
+    const form = document.querySelector('#quiz');
+    const transcript = document.querySelector('#transcript');
+    const result = document.querySelector('#result');
+    const submit = document.querySelector('#submit');
+    const retry = document.querySelector('#retry');
+    const lines = [...transcript.querySelectorAll('dd')].map((line) => line.textContent);
+    const answers = [
+      ['b', 'Đội bán hàng cần dùng phòng họp vào thứ Ba.'],
+      ['c', 'Lịch mới là thứ Tư lúc 2 giờ chiều.'],
+      ['a', 'Mai đề nghị họp trực tuyến.'],
+      ['b', 'Alex nói sẽ gửi lời mời mới trong chiều hôm đó.'],
+      ['c', 'Mai sẽ gửi bản tóm tắt khảo sát trước 12 giờ trưa thứ Tư.'],
+    ];
+    let playback = 0;
+    let speaking = null;
+
+    function stopReading(message) {
+      playback += 1;
+      audio?.cancel();
+      speaking = null;
+      stopButton.disabled = true;
+      playButton.disabled = false;
+      if (message) audioStatus.textContent = message;
+    }
+
+    function showAudioFallback() {
+      stopReading('Thiết bị này chưa phát được giọng đọc. Bạn có thể mở kịch bản bên dưới.');
+      transcript.hidden = false;
+    }
+
+    playButton.addEventListener('click', () => {
+      if (!audio || !window.SpeechSynthesisUtterance) {
+        showAudioFallback();
+        return;
+      }
+
+      stopReading();
+      const current = playback;
+      const english = audio.getVoices().filter((voice) => /^en(-|$)/i.test(voice.lang));
+      const firstVoice = english.find((voice) => voice.lang === 'en-US') || english[0];
+      const secondVoice = english.find((voice) => voice !== firstVoice) || firstVoice;
+      stopButton.disabled = false;
+      playButton.disabled = true;
+      audioStatus.textContent = 'Đang đọc đoạn hội thoại…';
+
+      function speakLine(index) {
+        if (current !== playback) return;
+        if (index === lines.length) {
+          stopReading('Đã nghe xong. Bạn có thể nghe lại hoặc nộp bài.');
+          return;
+        }
+        const voice = index % 2 === 0 ? firstVoice : secondVoice;
+        speaking = new SpeechSynthesisUtterance(lines[index]);
+        if (voice) speaking.voice = voice;
+        speaking.lang = voice?.lang || 'en-US';
+        speaking.rate = 0.88;
+        speaking.pitch = index % 2 === 0 ? 1.04 : 0.95;
+        speaking.onend = () => speakLine(index + 1);
+        speaking.onerror = () => {
+          if (current === playback) showAudioFallback();
+        };
+        audio.speak(speaking);
+      }
+
+      speakLine(0);
+    });
+
+    stopButton.addEventListener('click', () => stopReading('Đã dừng. Bấm Nghe từ đầu để phát lại.'));
+    window.addEventListener('pagehide', () => audio?.cancel());
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (submit.disabled) return;
+
+      if (!stopButton.disabled) stopReading('Đã dừng đoạn nghe.');
+      const values = new FormData(form);
+      let score = 0;
+      const groups = form.querySelectorAll('fieldset');
+
+      answers.forEach(([answer, explanation], index) => {
+        const correct = values.get('q' + (index + 1)) === answer;
+        if (correct) score += 1;
+        const feedback = groups[index].querySelector('.feedback');
+        feedback.textContent = (correct ? 'Đúng. ' : 'Chưa đúng. ') + explanation;
+        feedback.hidden = false;
+        groups[index].disabled = true;
+      });
+
+      submit.disabled = true;
+      retry.hidden = false;
+      result.textContent = 'Kết quả: ' + score + '/' + answers.length + ' câu đúng.';
+      result.hidden = false;
+      result.focus();
+      transcript.hidden = false;
+    });
+
+    retry.addEventListener('click', () => {
+      stopReading('Bạn có thể nghe lại trước khi nộp bài.');
+      form.reset();
+      form.querySelectorAll('fieldset').forEach((group) => {
+        group.disabled = false;
+        group.querySelector('.feedback').hidden = true;
+      });
+      submit.disabled = false;
+      retry.hidden = true;
+      result.hidden = true;
+      transcript.hidden = true;
+      transcript.open = false;
+      playButton.focus();
+    });
+  </script>
+</body>
+</html>

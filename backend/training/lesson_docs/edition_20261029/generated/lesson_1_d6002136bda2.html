@@ -1,0 +1,28 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><style>
+@page { size: A4; margin: 18mm 16mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', 'Noto Sans', Arial, sans-serif; color: #0f172a; font-size: 11pt; line-height: 1.55; }
+.tag { font-size: 8.5pt; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #2563eb; }
+h1 { font-size: 20pt; margin: 4pt 0 2pt; line-height: 1.25; }
+.sub { color: #64748b; margin: 0 0 12pt; font-size: 10pt; }
+h2 { font-size: 13pt; margin: 16pt 0 5pt; padding-bottom: 3pt; border-bottom: 1.5px solid #e2e8f0; color: #1e3a8a; page-break-after: avoid; }
+p { margin: 5pt 0; }
+ul, ol { margin: 4pt 0 6pt; padding-left: 20pt; }
+li { margin: 2pt 0; }
+code { font-family: Consolas, 'Courier New', monospace; font-size: 9.5pt; background: #eef2ff; padding: 0 3pt; border-radius: 3px; }
+pre { background: #0f172a; color: #e2e8f0; padding: 9pt 11pt; border-radius: 7px; font-size: 9pt; line-height: 1.45; overflow-wrap: anywhere; white-space: pre-wrap; page-break-inside: avoid; }
+pre code { background: none; color: inherit; padding: 0; font-size: inherit; }
+.box { border-radius: 8px; padding: 6pt 12pt 8pt; margin: 8pt 0; page-break-inside: avoid; }
+.obj { background: #eff6ff; border-left: 4px solid #2563eb; }
+.sum { background: #f0fdf4; border-left: 4px solid #16a34a; }
+.ex { background: #fffbeb; border-left: 4px solid #d97706; }
+.box h2 { border: none; margin: 4pt 0 2pt; padding: 0; color: inherit; }
+</style></head><body><div class="tag">Python Cơ Bản Cho Người Mới Bắt Đầu · Chương 1: Làm Quen Với Python · Bài 1</div><h1>Cài đặt Python &amp; IDE — Thực hành và hỏi đáp</h1><p class="sub">Phần bổ sung cho bài học · biên soạn 29/10/2026</p><h2>Tình huống, ví dụ và tự kiểm tra</h2>
+<p><strong>Tình huống:</strong> “Em đã cài Python nhưng VS Code báo không tìm thấy thư viện hoặc không chạy đúng file.” Kiểm tra terminal đang đứng ở thư mục nào, tên file đã lưu và trình thông dịch được chọn. Môi trường ảo tách thư viện của dự án khỏi Python hệ thống; cài gói và chạy chương trình bằng cùng một interpreter.</p>
+<pre><code>import sys
+print(sys.executable)
+print("Xin chào StudyOnline")</code></pre>
+<p>Chạy <code>python -m venv .venv</code> trong thư mục dự án. Trên Windows có thể chạy trực tiếp <code>.venv\Scripts\python.exe hello.py</code> mà không cần thay đổi chính sách PowerShell. Không đặt tên file trùng thư viện như <code>json.py</code>.</p>
+<p><strong>Tự luyện:</strong> tạo chương trình in tên và một phép tính; chạy từ terminal và nút Run. <strong>Hướng giải:</strong> hai cách phải dùng cùng interpreter và cho cùng kết quả; chụp lỗi nếu khác nhau. Đọc dòng cuối traceback rồi tìm vị trí thuộc file của mình, không cài lại toàn bộ công cụ ngay.</p>
+<h2>Nguồn học tiếp</h2>
+<p>https://docs.python.org/3/tutorial/</p></body></html>

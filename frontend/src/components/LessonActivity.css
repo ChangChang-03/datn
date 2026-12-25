@@ -1,0 +1,81 @@
+.lesson-activity {
+  margin-top: 1.5rem;
+  white-space: normal;
+}
+
+.lesson-activity h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 0.75rem;
+}
+
+.lesson-activity-samples,
+.lesson-activity-choices {
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+}
+
+.lesson-activity-samples button,
+.lesson-activity-choices button {
+  min-height: 3rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--s-border, #cbd5e1);
+  border-radius: 0.75rem;
+  background: var(--s-surface, #fff);
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+
+.lesson-activity-samples button:hover,
+.lesson-activity-choices button:not(:disabled):hover {
+  border-color: #2563eb;
+}
+
+.lesson-activity button:focus-visible,
+.lesson-activity summary:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.lesson-activity-samples strong,
+.lesson-activity-samples span {
+  display: block;
+}
+
+.lesson-activity-samples span {
+  font-size: 0.875rem;
+}
+
+.lesson-activity-game {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: var(--s-surface-2, #eff6ff);
+  border: 1px solid var(--s-border, #cbd5e1);
+}
+
+.lesson-activity-game p {
+  margin: 0.5rem 0;
+}
+
+.lesson-activity-prompt,
+.lesson-activity-choices {
+  margin-bottom: 0.75rem;
+}
+
+.lesson-activity-choices {
+  margin-top: 0.75rem;
+}
+
+.lesson-activity-choices button.is-correct {
+  color: #14532d;
+  border-color: #16a34a;
+  background: #dcfce7;
+}
+
+.lesson-activity-choices button.is-incorrect {
+  color: #7f1d1d;
+  border-color: #dc2626;
+  background: #fee2e2;
+}

@@ -1,0 +1,22 @@
+hoc-sinh | Tiếng Anh cho người mới bắt đầu | beginner | Học sinh lớp 1–5, người mới học và phụ huynh cùng luyện | Học qua tình huống ở nhà và ở lớp. Đi từ âm, từ quen thuộc đến giới thiệu, đặt câu hỏi và nói về một ngày của mình.
+# Âm, từ và lời chào
+## Chào hỏi và nói tên | Dùng Hello hoặc Hi khi gặp bạn. Dùng I am hoặc I'm để nói tên. Dùng What's your name? khi muốn hỏi tên. | A: Hi, I'm Mai. What's your name? B: I'm Ben. Nice to meet you! | Đổi vai với bạn học. Mỗi bạn nói tên và đáp lời chào. Ghi lại một cuộc gặp gồm 4 lượt. | A: Hello, I'm Linh. B: Hi, I'm An. A: Nice to meet you. B: Nice to meet you too.
+? Điền từ: Hello, I ___ Mai. | am | are | is | be | Chủ ngữ I dùng am khi giới thiệu tên.
+## Âm đầu và đồ vật quen thuộc | Mở miệng nhẹ và ngân /m/ với môi khép. Với /s/, đưa luồng hơi qua khe răng. Nghe âm đầu, rồi nói cả từ. | /m/: moon, map, milk. /s/: sun, sock, soup. | Chia moon, soup, map và sun thành hai nhóm âm đầu. Viết thêm một từ mỗi nhóm rồi đọc theo cặp. | /m/: moon, map, milk. /s/: soup, sun, sock.
+? Từ nào bắt đầu bằng cùng âm với moon? | map | sun | soup | sock | Moon và map đều bắt đầu bằng /m/.
+# Đồ vật, số lượng và gia đình
+## Đồ vật ở gần và ở xa | Dùng this cho một vật ở gần và that cho một vật ở xa. Với nhiều vật, dùng these ở gần và those ở xa. Dùng a trước âm phụ âm, an trước âm nguyên âm. | This is an eraser. That is a bag. These are two pencils. | Đặt một tẩy và hai bút trước mặt. Đặt cặp ở xa. Chỉ từng nhóm và đọc ba câu theo mẫu. | This is an eraser. These are two pencils. That is a school bag.
+? Chọn cụm đúng: This is ___ orange. | an | a | two | some | Orange bắt đầu bằng âm nguyên âm và là danh từ đếm được số ít trong câu.
+## Giới thiệu người thân | Dùng my khi nói người thân của mình. Dùng his hoặc her khi nói tên hay đồ vật của người đã nhắc đến. Dùng has với he/she. | This is my sister. Her name is Lan. She has a red bag. | Viết ba câu về một người bạn hoặc người thân. Nói người đó là ai, tên gì và có một đồ vật màu gì. | This is my brother. His name is Minh. He has a blue pencil.
+? Điền từ: This is my sister. ___ name is Lan. | Her | His | My | Your | Her chỉ tên của người chị hoặc em gái vừa nhắc.
+# Một ngày và điều em có thể làm
+## Thói quen và giờ giấc | Dùng hiện tại đơn để nói việc thường làm. Dùng at trước mốc giờ. Xếp các việc theo first và then. | I get up at seven. Then I go to school at eight. | Vẽ ba mốc giờ trong ngày của em. Viết một câu cho mỗi mốc và đọc theo thứ tự. | I get up at six. I go to school at seven. I have lunch at twelve.
+? Điền từ: I have lunch ___ twelve. | at | on | in | to | At đứng trước một mốc giờ như twelve.
+## Sở thích, khả năng và lời xin phép | Dùng like với tên món hoặc vật mình thích. Dùng can rồi động từ nguyên mẫu để nói khả năng hoặc xin phép. | I like apples. I can draw. Can I borrow a pencil, please? | Nói một món em thích, một việc em làm được và xin mượn một đồ vật. Đổi vai để trả lời Yes, of course hoặc Sorry, I need it. | I like oranges. I can swim. Can I borrow your ruler, please? — Yes, of course.
+? Chọn câu xin phép lịch sự. | Can I use your ruler, please? | I can ruler use. | Can I using it? | I like your ruler. | Can I + động từ nguyên mẫu là mẫu xin phép. Please giúp lời hỏi lịch sự.
+# @final
+? Chọn câu hỏi để hỏi tên bạn mới. | What's your name? | What time is it? | Where is my bag? | Can you swim? | What's your name? dùng để hỏi tên.
+? Chọn câu chỉ hai quyển sách ở gần. | These are two books. | This is two books. | That are two books. | These is a book. | These are chỉ nhiều đồ vật ở gần.
+? Điền từ: This is my brother. ___ bag is green. | His | Her | Their | Our | His chỉ đồ sở hữu của người anh hoặc em trai đã nhắc.
+? Từ nào bắt đầu bằng âm /s/? | soup | milk | map | moon | Soup bắt đầu bằng /s/.
+? Chọn câu nói về khả năng. | I can ride a bike. | I can riding a bike. | I am bike. | I can to ride a bike. | Sau can dùng dạng nguyên mẫu ride.

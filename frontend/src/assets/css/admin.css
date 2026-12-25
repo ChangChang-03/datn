@@ -1,0 +1,56 @@
+/* Hiệu ứng mở hộp thoại thêm/sửa ở trang quản trị: phóng nhẹ từ 95% lên 100% và hiện dần.
+   Phần khung chung của trang admin (thanh bên, thanh trên, thẻ thống kê, bảng, nút...) nằm trong studyonline.css. */
+@keyframes modalFadeIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Keep account actions visible when submenus expand or the viewport is short. */
+.sidebar.admin-sidebar {
+  height: 100dvh;
+  max-width: 100vw;
+}
+
+.admin-sidebar > .sidebar-brand,
+.admin-sidebar > .sidebar-footer {
+  flex: none;
+}
+
+.admin-sidebar-scroll {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.admin-sidebar .sidebar-footer {
+  gap: .625rem;
+  padding-block: .875rem max(.875rem, env(safe-area-inset-bottom));
+}
+
+.admin-sidebar .user-info {
+  min-width: 0;
+}
+
+.admin-sidebar .sidebar-user-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-sidebar .sidebar-logout {
+  min-height: 44px;
+  color: #fda4a4;
+}
+
+@media (max-height: 480px) {
+  .admin-sidebar .sidebar-user { display: none; }
+  .admin-sidebar .sidebar-section { padding-block: .5rem; }
+}

@@ -1,0 +1,31 @@
+/* Các class dùng chung bổ sung cho studyonline.css: trạng thái rỗng, trang đang tải, nút xóa/thành công */
+
+.empty-state { text-align: center; padding: 4rem 1rem; color: var(--text-muted); }
+.empty-state .icon { font-size: 3rem; margin-bottom: 1rem; }
+.empty-state h3 { font-size: 1.125rem; font-weight: 700; color: var(--text); margin-bottom: 0.5rem; }
+
+.loading-page { text-align: center; padding: 4rem 0; color: var(--text-muted); }
+.loading-page .spinner { width: 40px; height: 40px; border-width: 3px; margin-bottom: 1rem; }
+
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-danger:hover { background: #dc2626; }
+
+.btn-success { background: var(--success); color: #fff; }
+.btn-success:hover { background: #059669; }
+
+/* ── AI Tutor / AI Quiz — bố cục co giãn theo màn hình ─────────────── */
+.ai-tutor-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+@media (max-width: 860px) {
+  .ai-tutor-grid { grid-template-columns: 1fr; }
+  .ai-tutor-grid > :first-child { position: static !important; }
+  .ai-tutor-chat { height: 60vh !important; }
+}
+.ai-source-chip {
+  font-size: .7rem; padding: .2rem .5rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--primary) 10%, transparent); color: var(--s-primary); font-weight: 600;
+}

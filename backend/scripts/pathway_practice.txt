@@ -1,0 +1,60 @@
+#nen-tang-sinh-vien
+elective|môn tự chọn|My elective is photography.|Hỏi bạn học về ngành chính và một môn tự chọn.|What do you major in? Which elective are you taking?
+timetable|thời khóa biểu|Our timetable changes in March.|Thông báo giờ học đổi từ 8 sang 10 giờ.|According to the new timetable, class starts at ten instead of eight.
+crossroads|ngã tư|Turn right at the crossroads.|Chỉ đường từ cổng trường tới quán cạnh bưu điện.|Go straight from the gate and turn right at the crossroads. The cafe is next to the post office.
+renew|gia hạn|Can I renew this book online?|Bạn có 3 cuốn sách sắp đến hạn. Hỏi liệu có thể gia hạn thêm một tuần.|Can I renew all three books for another week?
+#lam-viec-nhom
+delegate|giao nhiệm vụ|We delegated the research to Mai.|Phân công một người tìm dữ liệu, một người kiểm tra nguồn.|I will delegate data collection to Ben. Sam will check the sources.
+fallback plan|phương án dự phòng|Our fallback plan is a recorded presentation.|Nếu phòng họp bị hủy, đề xuất họp trực tuyến.|If the room is unavailable, our fallback plan is an online meeting.
+remained stable|duy trì ổn định|Attendance remained stable at sixty percent.|Số người đi bộ không đổi ở mức 25%, đi xe đạp tăng từ 15 lên 20%.|Walking remained stable at 25 percent. Cycling rose by five percentage points.
+clarify|làm rõ|Could you clarify the final point?|Đề nghị bạn cùng nhóm giải thích một biểu đồ khó đọc.|Could you clarify what the red line represents and add a label?
+#phan-bien-hoi-thao
+reservation|điều còn băn khoăn|My main reservation concerns the cost.|Bạn ủng hộ mục tiêu nhưng muốn biết chi phí duy trì.|I support the aim. My main reservation concerns the long-term operating cost.
+proxy|chỉ số đại diện|Attendance is a weak proxy for engagement.|Giải thích vì sao không nên suy ra mức độ hài lòng từ thời gian truy cập.|Time on a page is an imperfect proxy for satisfaction. A confusing page may take longer to read.
+short-lived|chỉ tồn tại ngắn hạn|The increase proved short-lived.|Nhượng bộ rằng lợi ích ban đầu lớn rồi đề nghị đo sau sáu tháng.|Substantial as the initial benefits were, they may be short-lived. We should measure them again in six months.
+common ground|điểm đồng thuận|We found common ground on funding.|Hai bên ủng hộ học bổng nhưng khác cách xét chọn. Viết hai câu.|Both sides find common ground on providing scholarships. They disagree over how to select recipients.
+#nghe-de-co-ban
+seat number|số ghế|My seat number is sixteen.|Nghe bạn đọc cặp sixteen và sixty rồi nhắc lại ghế 16 phòng 60.|My seat number is sixteen and the room number is sixty.
+entrance|lối vào|Wait by the main entrance.|Viết chỉ dẫn lấy thẻ ở cổng trước khi vào phòng 5.|Collect your pass at the entrance before you go to Room Five.
+compulsory|bắt buộc|The speaking section is compulsory.|Diễn đạt rằng chỉ bài luận là tự chọn.|Every task is compulsory except the essay.
+rescheduled|đã được đổi lịch|The test was rescheduled for Tuesday.|Thông báo buổi thi chuyển từ thứ Ba sang thứ Năm, giờ không đổi.|The test has been rescheduled from Tuesday to Thursday at the same time.
+#doc-nghe-nghien-cuu
+confounder|yếu tố gây nhiễu|Prior knowledge may be a confounder.|Giải thích cách thời gian tự học có thể ảnh hưởng so sánh hai lớp.|Study time is a potential confounder if one group practises longer and achieves higher scores.
+response rate|tỷ lệ phản hồi|The response rate reached ninety percent.|Có 150 phản hồi từ 200 lời mời, 12 phiếu không hoàn chỉnh. Nêu cả hai chỉ số.|The response rate was 75 percent. Of the replies, 138 were complete.
+precision|độ chính xác của ước lượng|Additional data may improve precision.|Nêu lý do cần thêm dữ liệu khi khoảng ước lượng rộng.|The interval suggests limited precision. Additional observations could help narrow it.
+comparable|có thể so sánh được|The two samples are broadly comparable.|Một bài đo tốc độ, một bài đo độ chính xác. Hãy viết câu đối chiếu.|One task measures speed whereas the other measures accuracy. Their scores are not directly comparable.
+#ngay-dau-di-lam
+security desk|quầy an ninh|Ask at the security desk.|Nhờ lễ tân chỉ quầy an ninh và xác nhận cần mang gì.|Where is the security desk? Do I need my student card?
+shift|ca làm|My morning shift ends at noon.|Xác nhận ca 8 giờ đến 17 giờ với một giờ nghỉ và tính giờ làm.|My shift runs from eight to five with an hour for lunch. I work eight hours.
+spell|đánh vần|Could you spell your surname?|Xin người hướng dẫn đánh vần tên tệp và nhắc lại mã số.|Could you spell the file name and repeat the code, please?
+pending|đang chờ xử lý|Approval is still pending.|Báo đã nhập dữ liệu nhưng đang chờ phê duyệt.|I have entered the data. Approval is still pending.
+#email-hop-truc-tuyen
+time difference|chênh lệch múi giờ|There is a seven-hour time difference.|Đổi 16 giờ UTC sang giờ Hà Nội và xác nhận ngày.|With the seven-hour time difference, the meeting starts at eleven at night in Hanoi on the same day.
+mute|tắt micrô|Please mute your microphone.|Đề nghị người không phát biểu tắt micrô vì tiếng ồn.|Could everyone who is not speaking mute their microphone to reduce background noise?
+availability|thời gian có thể tham gia|Please confirm your availability.|Hỏi gián tiếp xem diễn giả có tham gia thứ Sáu được không.|Could you confirm whether the speaker is available on Friday?
+minutes|biên bản họp|I will circulate the minutes.|Viết dòng giao An gửi biên bản trước 15 giờ hôm nay.|An will circulate the minutes by three this afternoon.
+#xu-ly-khung-hoang
+workaround|giải pháp tình thế|A manual workaround is available.|Khách cần tệp trước 17 giờ. Đề nghị xuất thủ công và hỏi định dạng.|As a temporary workaround, we can export the file manually before five. Which format do you need?
+downtime|thời gian gián đoạn|The outage caused brief downtime.|Hệ thống dừng từ 9 giờ 55 đến 10 giờ 25, theo dõi đến 11 giờ. Nêu đúng thời gian gián đoạn.|Downtime lasted thirty minutes. Monitoring continued until eleven.
+under investigation|đang được điều tra|The cause is under investigation.|Báo ba hóa đơn trùng đã được phát hiện nhưng chưa rõ nguyên nhân.|Three duplicate invoices have been detected. The cause is still under investigation.
+estimated|ước tính|The estimated recovery time may change.|Chưa có giờ khôi phục. Cam kết cập nhật lúc 14 giờ.|We cannot give an estimated recovery time yet. We will share an update at two.
+#on-thi-nhap-mon
+deadline|hạn cuối|The deadline is Friday.|Đơn mở thứ Hai, hạn nộp thứ Sáu. Viết thông báo một câu.|Applications open on Monday and the deadline is Friday.
+venue|địa điểm tổ chức|The venue has changed.|Phòng mới là C5, giờ vẫn là 9 giờ. Báo cho nhóm.|The new venue is Room C5. We still start at nine.
+last semester|học kỳ trước|I volunteered last semester.|So sánh việc đi học bằng xe buýt hiện nay với đi bộ kỳ trước.|I take the bus now, but I walked to campus last semester.
+at no charge|miễn phí|Members can enter at no charge.|Diễn đạt lại Members do not have to pay mà không mở rộng đối tượng.|Members may enter at no charge.
+#ung-tuyen-thuc-tap
+qualification|bằng cấp hoặc năng lực cần có|A teaching qualification is required.|Viết yêu cầu bắt buộc về tiếng Anh và lợi thế về Excel.|English is required. Excel skills are a plus.
+enclose|gửi kèm|I enclose a copy of my CV.|Viết hai câu gửi hồ sơ cho vị trí trợ lý nghiên cứu.|I am applying for the research assistant role. I enclose my CV.
+coordinate|điều phối|I coordinated a campus event.|Nêu một hành động cụ thể cho thấy khả năng điều phối.|I coordinated a team of five volunteers at the book fair.
+reschedule|đổi lịch hẹn|Could we reschedule our call?|Xin dời phỏng vấn vì trùng lịch thi, đề xuất sáng thứ Sáu.|I have an exam at that time. Could we reschedule the interview for Friday morning?
+#viet-hoc-thuat
+evidence|bằng chứng|The survey provides preliminary evidence.|Viết nhận xét về 21 trong 30 sinh viên dùng ghi chú điện tử.|The survey provides evidence that 70 percent of respondents use digital notes.
+selection bias|sai lệch chọn mẫu|Voluntary recruitment may introduce selection bias.|Giải thích vì sao khảo sát chỉ trong câu lạc bộ sách có thể sai lệch.|Club members may read more than other students. This can introduce selection bias.
+attribute|ghi nhận nguồn|Attribute the idea to its author.|Diễn đạt lại nhận xét giả định của Mai rằng học nhóm có thể hữu ích.|Mai suggests that collaborative learning may be beneficial.
+in contrast|trái lại|In contrast, the second group preferred paper.|Viết hai câu đối chiếu nhóm thích học sáng và nhóm thích học tối.|Group A preferred morning classes. In contrast, Group B favoured evening sessions.
+#dam-phan-du-an
+contingent on|phụ thuộc vào điều kiện|The release is contingent on approval.|Cam kết giao vào thứ Năm nếu có duyệt ngân sách trước thứ Hai.|Thursday delivery is contingent on budget approval before Monday.
+scope|phạm vi công việc|We need to reduce the scope.|Soạn hai phương án thay đổi phạm vi hoặc kéo dài lịch.|We can reduce the scope and launch now or keep all features and launch next month.
+contingency plan|kế hoạch dự phòng|We have a contingency plan for delays.|Mô tả phương án dự phòng nếu đối tác không gửi dữ liệu.|If the partner misses the deadline, our contingency plan is to use sample data.
+action item|đầu việc sau cuộc họp|Each action item needs an owner.|Ghi một đầu việc cho Hoa, có hạn và kết quả bàn giao.|Hoa will send the updated project schedule by noon on Monday.

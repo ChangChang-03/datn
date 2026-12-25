@@ -1,0 +1,21 @@
+luyen-thi | Nhập môn ôn thi tiếng Anh đại học | beginner | Sinh viên cần luyện đọc đề và làm trắc nghiệm từ mức cơ bản | Đọc thông báo trong trường, tìm hạn nộp, chọn thì và nhận diện phương án gây nhiễu. Hai bài luyện chương và một bài kiểm tra tổng hợp.
+# Đọc đề và tìm thông tin
+## Tìm thời hạn trong thông báo | Khoanh động từ chỉ yêu cầu và cụm chỉ hạn. By bao gồm mốc cuối, before yêu cầu xong trước mốc đó. Phân biệt ngày gửi và ngày phải làm. | Posted Monday. Submit your form by Thursday. Interviews start on Friday. | Viết hai dòng ghi ngày nộp muộn nhất và ngày phỏng vấn. Đổi by Thursday thành before Thursday rồi xác định lại ngày nộp trọn vẹn cuối cùng. | Thursday is the deadline. Interviews start on Friday. Với before Thursday, hãy nộp chậm nhất vào thứ Tư.
+? Apply by May 6. Classes start May 9. What is the application deadline? | May 6 | May 9 | May 7 | May 10 | By May 6 chỉ hạn nộp đơn.
+? Which phrase excludes Friday itself? | before Friday | by the end of Friday | on Friday | during Friday | Before yêu cầu hoàn tất trước thứ Sáu.
+## Đọc lịch học khi đổi phòng | Xác định thông tin nào thay đổi. From chỉ vị trí cũ và to chỉ vị trí mới. Nếu giờ giữ nguyên, đừng chọn giờ được nhắc trong câu khác. | The 9 am seminar has moved from Room 4 to Room 8. Lunch is at noon. | Ghi giờ và địa điểm mới. Viết tin nhắn báo cho bạn cùng lớp bằng một câu tiếng Anh. | Meet me in Room 8 at 9 am. Phòng 4 là địa điểm cũ và noon là giờ ăn trưa.
+? The lab moves from B2 to C4. Where is it now? | C4 | B2 | C2 | B4 | To chỉ nơi chuyển tới.
+? The room has changed but the time remains the same. What changed? | Location | Date | Duration | Tutor | Room chỉ địa điểm.
+# Chọn đáp án theo ngữ cảnh
+## Phân biệt hiện tại đơn và quá khứ đơn | Tìm dấu hiệu thời gian trước khi nhìn đáp án. Every week diễn tả thói quen. Last week xác định một khoảng đã kết thúc. | Linh studies every evening. She studied at the library last night. | Chia động từ trong hai câu Minh usually (walk) to class. Yesterday he (take) a bus. Đánh dấu từ quyết định thì. | Minh usually walks to class. Yesterday he took a bus. Usually đi với thói quen và yesterday yêu cầu quá khứ.
+? Tom ___ his notes last night. | checked | checks | checking | has check | Last night yêu cầu quá khứ đơn.
+? She usually ___ the bus to campus. | takes | take | taking | taken | Ngôi thứ ba số ít dùng takes.
+## Nhận diện cách diễn đạt tương đương | Tìm cụm có cùng nghĩa với đề. So sánh chủ thể, hành động và phủ định thay vì chỉ chọn đáp án lặp từ. | The library is closed on Sunday. This means students cannot enter it on Sunday. | Diễn đạt lại câu Admission is free for students. Sau đó giải thích vì sao Everyone can enter for free sai. | Students do not have to pay to enter. Everyone mở rộng đối tượng vượt quá thông báo.
+? You must bring ID. Which statement is equivalent? | ID is required. | ID is optional. | ID is sold here. | ID is forbidden. | Must diễn đạt yêu cầu bắt buộc.
+? The lecture is postponed. What happened? | It will take place later. | It ended early. | It is free. | It has been cancelled permanently. | Postponed nghĩa là hoãn.
+# @final
+? Return books by June 7. Fines start on June 8. When is the last day to return them without a fine? | June 7 | June 8 | June 9 | June 10 | Ngày cuối là ngày sau by.
+? Today's exam moves from Hall A to Hall B at the original time. Where should you go? | Hall B | Hall A | Both halls | The library | To chỉ địa điểm mới.
+? Last term our class ___ three projects. | completed | completes | completing | complete | Last term là mốc quá khứ.
+? Every Friday Lan ___ her vocabulary. | reviews | review | reviewing | have reviewed | Lan là chủ ngữ số ít.
+? Only staff may enter. Which statement follows? | Students without staff status cannot enter. | Everyone may enter. | Staff must stay outside. | All visitors are welcome. | Only staff giới hạn người được phép vào.

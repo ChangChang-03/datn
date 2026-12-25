@@ -1,0 +1,21 @@
+nguoi-di-lam | Tiếng Anh ứng tuyển thực tập | beginner | Sinh viên chuẩn bị hồ sơ và phỏng vấn lần đầu | Từ tin tuyển dụng đến thư ứng tuyển, tự giới thiệu và xác nhận phỏng vấn. Hoàn thành một bộ mẫu có thể chỉnh sửa theo vị trí thực tập.
+# Đọc tin tuyển dụng và gửi hồ sơ
+## Phân biệt yêu cầu bắt buộc và ưu tiên | Required và must chỉ điều kiện bắt buộc. Preferred và a plus nêu lợi thế. Tìm thêm giờ làm và cách ứng tuyển trước khi viết thư. | Marketing intern. Excel required. Design experience preferred. Send a CV by Friday. | Lập hai cột điều kiện và lợi thế. Viết một câu về kỹ năng bạn có thể chứng minh bằng bài tập nhóm. | Excel là yêu cầu, kinh nghiệm thiết kế là lợi thế. Ví dụ I used Excel to track our project expenses.
+? Excel is required. What must an applicant know? | Excel | Design | French | Photography | Required xác định điều kiện.
+? Which phrase indicates an advantage rather than a requirement? | Experience is a plus. | Experience is mandatory. | Experience is essential. | Experience is required. | A plus chỉ điểm cộng.
+## Viết email ứng tuyển ngắn | Đặt tên vị trí và họ tên ở tiêu đề. Mở đầu bằng mục đích, thêm bằng chứng kỹ năng rồi nhắc tài liệu đính kèm. | Dear Hiring Team, I am applying for the sales internship. I helped run a campus sale. Please find my CV attached. | Viết tiêu đề và ba câu ứng tuyển thực tập kế toán. Nêu việc đã làm với bảng tính và đính kèm CV. | Accounting Internship – Linh Tran. I am applying for the accounting internship. I tracked club expenses in Excel. My CV is attached.
+? Which subject best identifies a role and an applicant? | Design Intern Application – An Le | Hello | Please read | My document | Tiêu đề cần có vị trí và tên.
+? Which line tells the reader a file is included? | My CV is attached. | I will call tomorrow. | I like your team. | I am available now. | Attached là đính kèm.
+# Phỏng vấn và xác nhận lịch
+## Giới thiệu bản thân trong ba câu | Nêu ngành học, một trải nghiệm cụ thể và điều muốn học. Dùng hiện tại cho hoàn cảnh và quá khứ cho trải nghiệm đã kết thúc. | I am a finance student. I managed the budget for a student event. I want to learn how to prepare reports. | Viết ba câu cho vị trí chăm sóc khách hàng. Đọc trong 30 giây và kiểm tra có động từ chỉ hành động cụ thể chưa. | I study business. I answered questions at a campus fair. I want to improve my customer support skills.
+? Which sentence gives concrete evidence of teamwork? | I organised a fair with four classmates. | I like work. | I am great. | I love success. | Hành động và số người làm rõ trải nghiệm.
+? Last year I ___ a student club. | joined | joins | joining | join | Dùng quá khứ đơn với last year.
+## Xác nhận giờ phỏng vấn | Nhắc lại ngày, giờ và hình thức gặp. Dùng Could we để đề xuất lựa chọn thay thế nếu bị trùng lịch. | Thank you for the invitation. I can attend the online interview at 10 am on Tuesday. | Bạn có tiết học lúc 10 giờ. Hãy cảm ơn và đề nghị 2 giờ chiều cùng ngày. | Thank you for the invitation. I have a class at 10 am. Could we meet at 2 pm on Tuesday instead?
+? Which sentence politely proposes another time? | Could we meet at noon instead? | Change it now. | You are wrong. | I refuse. | Could we là lời đề nghị lịch sự.
+? What does 2 pm mean in 24-hour time? | 14:00 | 02:00 | 12:00 | 16:00 | Sau trưa cộng 12 vào giờ từ 1 đến 11.
+# @final
+? French preferred, English essential. Which language is required? | English | French | Both | Neither | Essential là thiết yếu.
+? Which opening states the purpose of an application? | I am applying for the IT internship. | It is sunny today. | I live nearby. | Thank you for yesterday. | Nêu rõ vị trí muốn ứng tuyển.
+? Which sentence correctly describes a completed project? | I designed a poster last month. | I design yesterday. | I designing yesterday. | I designs last month. | Designed là dạng quá khứ.
+? Which line confirms both time and format? | I confirm our online meeting at 3 pm. | Yes, thanks. | I like mornings. | Where is the office? | Online nêu hình thức và at 3 pm nêu thời gian.
+? Which closing invites a follow-up politely? | Please let me know if you need any further information. | Answer me today. | Send money. | Read my CV now. | Please let me know thể hiện thái độ hợp tác.

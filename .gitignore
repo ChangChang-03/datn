@@ -1,0 +1,36 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.*
+!.env.example
+!.env.production.example
+
+# Python / Java generated files
+__pycache__/
+*.pyc
+*.class
+
+# Local audit scratch directories
+/.tmp-audit-*/
+
+# Local database snapshot, API environment, and exported student records
+/database/studyonline_backup.sql
+/StudyOnline.postman_environment.json
+/docs/functional-export-enrollments.csv
+/docs/functional-export-payments.csv
+/docs/functional-ui-export.csv

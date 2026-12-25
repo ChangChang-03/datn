@@ -1,0 +1,51 @@
+.topic-course { min-width: 0; border: 1px solid var(--s-border); border-radius: 8px; padding: .8rem; container: topics / inline-size; }
+.topic-course-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; margin: 0 0 .5rem; font-size: .9rem; }
+.topic-course-title small { font-size: .75rem; font-weight: 400; color: var(--s-text-muted); }
+.topic-score { padding: .7rem 0; }
+.topic-score + .topic-score { border-top: 1px solid var(--s-border); }
+.topic-score-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto 48px; align-items: center; gap: .45rem .75rem; margin-bottom: .4rem; }
+.topic-score-name { font-size: .85rem; overflow-wrap: anywhere; }
+.topic-score-count { font-size: .75rem; color: var(--s-text-muted); }
+.topic-score-status { padding: .15rem .4rem; border-radius: 5px; font-size: .72rem; font-weight: 600; }
+.topic-score-percent { text-align: right; font-size: .85rem; font-variant-numeric: tabular-nums; }
+@container topics (max-width: 550px) {
+  .topic-score-row { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .topic-score-name { grid-column: 1 / -1; }
+}
+@container topics (max-width: 300px) {
+  .topic-score-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .topic-score-status { grid-row: 3; justify-self: start; }
+}
+
+.topic-results { min-width: 0; }
+.topic-results-toolbar, .topic-results-footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.75rem; }
+.topic-results-toolbar { margin-bottom:.85rem; }
+.topic-results-toolbar p { margin:0; color:var(--s-text-muted); font-size:.82rem; }
+.topic-results-toolbar label { display:flex; align-items:center; gap:.5rem; font-size:.78rem; min-width:0; max-width:100%; }
+.topic-results-toolbar select { min-width:0; max-width:240px; padding:.45rem .6rem; border:1px solid var(--s-border); border-radius:8px; background:var(--s-surface); color:var(--s-text); font:inherit; }
+.topic-results-filters { display:flex; flex-wrap:wrap; gap:.4rem; padding-bottom:.85rem; border-bottom:1px solid var(--s-border); }
+.topic-results button { cursor:pointer; font:inherit; color:var(--s-text-muted); border:1px solid var(--s-border); background:var(--s-surface); border-radius:7px; padding:.4rem .65rem; font-size:.75rem; }
+.topic-results-filters button[aria-pressed="true"] { color:var(--primary-hover); background:#eff6ff; border-color:#93c5fd; }
+.topic-results-filters button span { margin-left:.25rem; font-weight:700; }
+.topic-results button:disabled { opacity:.45; cursor:default; }
+.topic-results button:focus-visible, .topic-results select:focus-visible, .topic-results summary:focus-visible { outline:2px solid var(--primary); outline-offset:3px; }
+.topic-results-item { padding:.7rem 0; }
+.topic-results-item + .topic-results-item { border-top:1px solid var(--s-border); }
+.topic-results-course { display:block; font-size:.7rem; color:var(--s-text-muted); overflow-wrap:anywhere; margin-bottom:.2rem; }
+.topic-results .topic-score { padding:0; }
+.topic-results .topic-score-row { grid-template-columns:minmax(0,1fr) auto auto 48px; margin:0; }
+.topic-results .topic-score .s-progress { display:none; }
+.topic-results-footer { border-top:1px solid var(--s-border); padding-top:.75rem; color:var(--s-text-muted); font-size:.75rem; }
+.topic-results-pages { display:flex; gap:.4rem; }
+.topic-results-help { margin-top:.85rem; color:var(--s-text-muted); font-size:.75rem; line-height:1.6; }
+.topic-results-help summary { cursor:pointer; width:fit-content; }
+.topic-results-help p { margin:.5rem 0 0; }
+@media (max-width:700px) {
+ .topic-results-toolbar label { width:100%; }
+ .topic-results-toolbar select { flex:1; max-width:100%; width:0; }
+ .topic-results .topic-score-row { grid-template-columns:minmax(0,1fr) auto; gap:.35rem .5rem; }
+ .topic-results .topic-score-name { grid-column:1; }
+ .topic-results .topic-score-percent { grid-column:2; grid-row:1; }
+ .topic-results .topic-score-count { grid-column:1; grid-row:2; }
+ .topic-results .topic-score-status { grid-column:2; grid-row:2; text-align:center; }
+}

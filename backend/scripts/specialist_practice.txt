@@ -1,0 +1,15 @@
+#phong-van-quoc-te
+stakeholder|bên liên quan|Each stakeholder raised a different concern.|Nêu cách giải quyết bất đồng giữa hai phòng ban.|I asked each stakeholder to rank the risks before we selected a compromise.
+turnaround time|thời gian hoàn tất|The new process reduced turnaround time.|Báo cáo mức giảm từ tám ngày xuống sáu ngày.|We cut turnaround time by a quarter.
+in hindsight|khi nhìn lại|In hindsight, the test was too narrow.|Nêu một thay đổi nếu có cơ hội thực hiện lại dự án.|In hindsight, I would have included more users in the trial.
+benefits package|gói phúc lợi|The benefits package includes training.|Hỏi về ngân sách đào tạo trong thư nhận việc.|Could you clarify the training allowance in the benefits package?
+#thuyet-trinh-chuyen-nghiep
+takeaway|ý chính cần ghi nhớ|The main takeaway is the cost reduction.|Tóm tắt phát hiện quan trọng nhất cho người nghe.|The key takeaway is that we can reduce waste without delaying delivery.
+baseline|mốc so sánh ban đầu|March is our baseline.|Nêu thay đổi từ 30 lên 42 phần trăm.|The rate rose twelve percentage points above the baseline.
+limitation|hạn chế|Sample size is a limitation.|Trả lời câu hỏi về tính đại diện của khảo sát.|One limitation is that all respondents were volunteers.
+endorse|tán thành|We ask the panel to endorse the trial.|Đề nghị hội đồng ủng hộ thử nghiệm quy mô nhỏ.|Will the panel endorse a trial with two teams?
+#thuong-mai-quoc-te
+quotation|bảng báo giá|The quotation excludes shipping.|Hỏi báo giá có bao gồm đóng gói hay chưa.|Does the quotation include packing?
+amendment|bản sửa đổi|The amendment changes the delivery date.|Xác nhận thay đổi ngày nhưng giữ nguyên số lượng.|The amendment changes only the date. The quantity remains unchanged.
+partial shipment|giao hàng từng phần|We can accept a partial shipment.|Đề xuất gửi trước 20 sản phẩm vào thứ Sáu.|Could you arrange a partial shipment of twenty units on Friday?
+shortfall|số lượng còn thiếu|We recorded a shortfall of five units.|Thông báo thiếu bảy sản phẩm và xin thời gian gửi bù.|We found a shortfall of seven units. When can you send the balance?

@@ -1,0 +1,159 @@
+[
+  {
+    "title": "Nghe hội thoại và ghi chi tiết",
+    "kicker": "Mục tiêu bài học",
+    "board": [
+      "REFERENCE  [ Letter ] [ Digit ] [ Digit ]"
+    ],
+    "takeaway": "Phân biệt mã xác nhận và số phòng",
+    "vi": "Trên màn hình là ô mã của một phiếu đặt chỗ. Ô đầu dành cho một chữ cái, hai ô sau là chữ số. Khi nhân viên cho cả mã xác nhận và số phòng, bạn cần ghi đúng dữ kiện của từng ô. Cuối bài, bạn sẽ tự đọc một mã và dùng cách đọc từng chữ số để người nghe kiểm tra.",
+    "en": "The first box takes a letter. The next two boxes take digits. Listen for the reference code. If you also hear a room number, keep it in a separate field.",
+    "instruction": "Nhìn thẳng máy quay. Cho hiện mục tiêu sau khi gọi tên bài. Với bài 482, chèn ảnh hai bạn gặp nhau.",
+    "pause": 7,
+    "slide": "01.jpg",
+    "camera": "01.mp4"
+  },
+  {
+    "title": "Cách làm",
+    "kicker": "Kiến thức",
+    "board": [
+      "Đọc trước các ô cần điền để đoán loại thông tin: một tên, một số, một ngày hay nơi chốn. Khi người nói tự sửa, ghi thông tin cuối cùng đã xác nhận."
+    ],
+    "takeaway": "Tìm dấu hiệu → Chọn mẫu → Kiểm tra ý nghĩa",
+    "vi": "Đọc trước các ô cần điền để đoán loại thông tin: một tên, một số, một ngày hay nơi chốn. Khi người nói tự sửa, ghi thông tin cuối cùng đã xác nhận. Hãy tách thao tác này thành ba bước. Xác định điều mình cần tìm hoặc diễn đạt, áp dụng mẫu vừa học, rồi đọc lại để xem câu trả lời có còn đúng với ngữ cảnh hay không. Ngay sau đây chúng ta sẽ dùng một ví dụ cụ thể.",
+    "en": "Focus on the clue first. Then decide what that clue tells you to do.",
+    "instruction": "Đọc từng ý với nhịp chậm. Chỉ vào ô tương ứng khi giới thiệu từng bước.",
+    "pause": 0,
+    "slide": "02.jpg",
+    "camera": "02.mp4"
+  },
+  {
+    "title": "Thử trên ví dụ",
+    "kicker": "Ví dụ làm mẫu",
+    "board": [
+      "C for Charlie, followed by forty. That’s four zero. The room number is fourteen."
+    ],
+    "takeaway": "Ghi một dấu hiệu trong câu",
+    "vi": "Quan sát ví dụ trên bảng. Lần đầu, hãy nghe để hiểu tình huống. Lần thứ hai, đọc thầm và chọn một cụm từ có ảnh hưởng trực tiếp tới cách làm. Chúng ta sẽ đối chiếu lựa chọn sau khoảng dừng.",
+    "en": "Listen to the example. C for Charlie, followed by forty. That’s four zero. The room number is fourteen. Which words would you use as evidence?",
+    "instruction": "Hiện câu nguyên vẹn. Đọc phần tiếng Anh theo nhịp tự nhiên. Tạm giữ phần phân tích.",
+    "pause": 12,
+    "slide": "03.jpg",
+    "camera": "03.mp4"
+  },
+  {
+    "title": "Giáo viên phân tích",
+    "kicker": "Chữa ví dụ",
+    "board": [
+      "C for Charlie + four zero → C40",
+      "Room number → 14"
+    ],
+    "takeaway": "Mã ở sau reference · Số phòng ở sau room number",
+    "vi": "Charlie xác nhận chữ cái C. Forty cho biết số bốn mươi, và four zero giúp ta kiểm tra thứ tự chữ số. Ghi C40 vào ô mã. Số fourteen xuất hiện sau room number nên đi vào ô số phòng. Bây giờ nghe mình đọc hai số một lần nữa. Chú ý trọng âm trong fourTEEN và FORty.",
+    "en": "C for Charlie, followed by forty. Four zero. The room number is fourteen. In forty, I stress the first syllable. In fourteen, I can make the final syllable stronger for this contrast.",
+    "instruction": "Chuyển từ câu mẫu sang phần phân tích. Tô hoặc chỉ từng cụm khi giải thích.",
+    "pause": 8,
+    "slide": "04.jpg",
+    "camera": "04.mp4"
+  },
+  {
+    "title": "Nghe và ghi bằng chứng",
+    "kicker": "Luyện có hướng dẫn",
+    "board": [
+      "Which number belongs after the letter?"
+    ],
+    "takeaway": "Lượt nghe đầu · Chỉ hiện câu hỏi",
+    "vi": "Đọc câu hỏi trước. Khi tiếng Anh bắt đầu, hãy ghi một từ hoặc cụm từ làm bằng chứng. Sau lượt nghe, trả lời bằng một câu hoàn chỉnh.",
+    "en": "Which number belongs after the letter? Listen carefully. The reference is B for Bravo, followed by sixteen. That's one six, not six zero. Please write it in the top box.",
+    "instruction": "Giữ nguyên câu hỏi trên màn hình. Đọc đúng số, tên và từ đính chính. Giữ bản chép lời cho cảnh kế.",
+    "pause": 14,
+    "slide": "05.jpg",
+    "camera": "05.mp4"
+  },
+  {
+    "title": "Đối chiếu đoạn nghe",
+    "kicker": "Chữa bài nghe",
+    "board": [
+      "The reference is B for Bravo, followed by sixteen. That's one six, not six zero. Please write it in the top box.",
+      "Sixteen. The speaker spells it out as one six to prevent confusion with sixty."
+    ],
+    "takeaway": "Gạch chân cụm làm bằng chứng",
+    "vi": "Trong bản chép lời, B for Bravo xác nhận chữ cái B. Sau followed by là sixteen. Mình nghe được one six, tức chữ số một rồi chữ số sáu. Cụm not six zero phủ định cách đọc sáu mươi. So lại ô bạn đã ghi. Nếu viết B60, hãy gạch phần 60 và thay bằng 16.",
+    "en": "Write B sixteen. B for Bravo, followed by one six. The speaker says not six zero, so sixty is ruled out.",
+    "instruction": "Đọc phần trả lời trước, rồi chỉ bằng chứng trong bản chép lời. Để người xem đọc lại một lượt.",
+    "pause": 10,
+    "slide": "06.jpg",
+    "camera": "06.mp4"
+  },
+  {
+    "title": "Khôi phục từ bị thiếu",
+    "kicker": "Luyện ngữ cảnh",
+    "board": [
+      "The reference is B for Bravo, ______ sixteen. That's one six, not six zero. Please write it in the top box."
+    ],
+    "takeaway": "Viết cụm còn thiếu rồi đọc cả câu",
+    "vi": "Che phần chữa ở phiếu. Đọc từ ngay trước và ngay sau chỗ trống. Chọn một từ hoặc cụm khớp cả ngữ pháp lẫn nghĩa của toàn câu. Bạn có mười lăm giây để viết và đọc lại.",
+    "en": "Complete the gap. Read the whole sentence aloud before checking your answer.",
+    "instruction": "Giữ ô trống trên bảng. Chờ đủ thời gian để học viên đọc và tự điền.",
+    "pause": 15,
+    "slide": "07.jpg",
+    "camera": "07.mp4"
+  },
+  {
+    "title": "Kiểm tra cụm từ",
+    "kicker": "Chữa bài điền từ",
+    "board": [
+      "followed by",
+      "The reference is B for Bravo, followed by sixteen. That's one six, not six zero. Please write it in the top box."
+    ],
+    "takeaway": "Kiểm tra vị trí và ý nghĩa trong câu",
+    "vi": "Cụm cần điền là followed by. Hãy nghe cả câu, sau đó chỉ vào vị trí vừa điền. Nếu câu đọc lên nghe lạ, đối chiếu dạng từ và trật tự từ trước khi luyện thêm.",
+    "en": "Listen to the completed version. The reference is B for Bravo, followed by sixteen. That's one six, not six zero. Please write it in the top box.",
+    "instruction": "Đưa cụm từ vào đúng chỗ trống. Đọc lại đoạn theo nhịp bình thường.",
+    "pause": 7,
+    "slide": "08.jpg",
+    "camera": "08.mp4"
+  },
+  {
+    "title": "Áp dụng vào tình huống mới",
+    "kicker": "Bài tập thực hành",
+    "board": [
+      "Đọc mã D14 với từ gợi ý và hai chữ số."
+    ],
+    "takeaway": "Tạm dừng nếu cần thêm thời gian",
+    "vi": "Bây giờ hãy tự làm yêu cầu này. Đọc mã D14 với từ gợi ý và hai chữ số. Trước khi hoàn thành, đối chiếu các chi tiết đề cho, sau đó chọn đúng cấu trúc vừa học. Dành ít nhất hai mươi lăm giây làm bài trước khi xem mẫu.",
+    "en": "Make your own response. Use the details on the screen and check that you have answered the whole task.",
+    "instruction": "Cắt sang slide đề bài. Giữ nguyên đề bài trong thời gian làm bài.",
+    "pause": 25,
+    "slide": "09.jpg",
+    "camera": "09.mp4"
+  },
+  {
+    "title": "So với mẫu và sửa một chỗ",
+    "kicker": "Chữa bài thực hành",
+    "board": [
+      "D for Delta, followed by fourteen. That's one four."
+    ],
+    "takeaway": "Đối chiếu dữ kiện · Cấu trúc · Mục đích",
+    "vi": "Đọc D for Delta để người nghe nhận rõ chữ D. Dùng followed by để báo hiệu phần số. Đọc fourteen một lần, rồi đọc one four để người nghe đối chiếu. Luyện thêm với mã F18. Đọc câu của bạn rồi nghe lại bản ghi để kiểm tra thứ tự hai chữ số.",
+    "en": "D for Delta, followed by fourteen. That’s one four. For the next code, use F for Foxtrot. Then say eighteen and check it by reading one eight.",
+    "instruction": "Làm mẫu trọn câu bằng tiếng Anh. Chỉ lại vào đề bài để giải thích vì sao mẫu đáp ứng yêu cầu.",
+    "pause": 20,
+    "slide": "10.jpg",
+    "camera": "10.mp4"
+  },
+  {
+    "title": "Tự kiểm tra trước khi kết thúc",
+    "kicker": "Ôn lại",
+    "board": [
+      "Ghi mã nghe được và dùng phần đọc từng ký tự để kiểm tra."
+    ],
+    "takeaway": "Bài tiếp theo · Nghe bài nói học thuật và ghi quan hệ ý",
+    "vi": "Quay lại mục tiêu ban đầu. Ghi mã nghe được và dùng phần đọc từng ký tự để kiểm tra. Hãy tự giải thích cách làm trong một câu và thử lại bài vận dụng mà không nhìn mẫu. Dùng tài liệu của bài để kiểm tra phần bạn còn phân vân.",
+    "en": "Say what you learned and give one example of your own. Then check your work in the worksheet.",
+    "instruction": "Quay lại góc nhìn thẳng máy quay. Chỉ người học đến phiếu PDF và bài kế tiếp.",
+    "pause": 10,
+    "slide": "11.jpg",
+    "camera": "11.mp4"
+  }
+]

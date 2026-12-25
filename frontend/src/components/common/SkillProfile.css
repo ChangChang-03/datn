@@ -1,0 +1,24 @@
+.skill-profile,.skill-plan {color:var(--s-text,#152447); border-radius:16px; padding:clamp(1rem,2vw,1.5rem); background:var(--s-surface,#fff); border:1px solid var(--s-border,#dae4f1); margin:1rem 0; min-width:0; overflow-wrap:anywhere}
+.skill-profile h2 {font-size:1.28rem; font-weight:800}
+.skill-profile h3,.skill-plan h3 {font-size:1rem; font-weight:750}
+.skill-profile p,.skill-plan p,.skill-profile summary {font-size:.89rem; color:var(--s-text-muted,#53647b); margin:.5rem 0}
+.skill-graphs {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:1.25rem;margin:1.5rem 0}
+.skill-line-head {display:flex;gap:.6rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.skill-chart {height:280px;position:relative;margin-top:.5rem}
+.skill-line-head select {border:1px solid #d0dceb;border-radius:9px;padding:.35rem .6rem;font-size:.85rem;background:var(--s-surface,#fff)}
+.skill-profile .skill-empty {padding:2rem;background:#f5f8fe;border-radius:12px}
+.skill-scroll {overflow-x:auto}
+.skill-scroll table {width:100%;font-size:.88rem;white-space:nowrap;text-align:right;border-collapse:collapse}
+.skill-scroll td,.skill-scroll th {padding:.72rem .55rem;border-bottom:1px solid #dee6f0;text-align:right}
+.skill-scroll th:first-child {text-align:left}
+.skill-scroll thead {background:#f3f7fe}
+.skill-up {color:#04745a}
+.skill-down {color:#b53d14}
+.skill-profile summary {cursor:pointer;color:#2258c3;font-weight:650}
+.skill-plan {background:#f6f9ff}
+.skill-plan ol {margin:.8rem 0 0;display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));list-style:none;padding:0}
+.skill-plan a {display:block;padding:.9rem;background:white;border:1px solid #dce5f3;border-radius:12px;height:100%;color:#144aa9;font-size:.92rem;font-weight:700;text-decoration:none}
+.skill-plan a:hover {border-color:#235ac8}
+.skill-plan a small {display:block;margin-top:.4rem;font-weight:500;line-height:1.5;color:#4d617e}
+@media(max-width:1080px){.skill-graphs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.skill-chart{height:235px}.skill-scroll td,.skill-scroll th{padding:.6rem .35rem}}

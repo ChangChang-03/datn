@@ -1,0 +1,92 @@
+.pt { max-width:1180px; margin:auto; line-height:1.6; color:var(--s-text,#152447); overflow-wrap:anywhere; }
+.pt h1 { font-size:clamp(1.45rem,3vw,2rem); font-weight:800; margin:4px 0 20px; }
+.pt h2 { font-size:1.18rem; font-weight:750; margin:14px 0; }
+.pt h3:where(:not(.catalog-card h3)),.pt summary { font-weight:700; }
+.pt summary { cursor:pointer; }
+.pt small { color:#3867c8; font-size:.8rem; font-weight:750; letter-spacing:.025em; }
+.pt p:where(:not(.catalog-card-note, .catalog-card-price)) { margin:.75rem 0; }
+.pt-panel { background:var(--s-surface,#fff); padding:clamp(16px,2vw,28px); border:1px solid var(--s-border,#dce4f3); border-radius:18px; margin-bottom:18px; min-width:0; box-shadow:0 6px 18px #17316c06; }
+.pt-top { position:sticky; top:78px; z-index:5; padding-block:12px; }
+.pt-top strong { font-size:1.25rem; font-variant-numeric:tabular-nums; }
+.pt progress { display:block; margin:8px 0; width:100%; height:10px; accent-color:#2563eb; }
+.pt-grid { display:grid; grid-template-columns:minmax(0,1fr) 330px; gap:18px; align-items:start; }
+.pt-grid.bank { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.pt-row,.pt-between { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.pt-row { margin-block:16px; }
+.pt-between { justify-content:space-between; }
+.pt button:where(:not(.catalog-action)),.pt-link { padding:10px 16px; border-radius:10px; background:#2258d8; color:white; font-weight:650; cursor:pointer; display:inline-block; }
+.pt button:where(:not(.catalog-action)).soft,.pt button:where(:not(.catalog-action)).pt-choice,.pt-lesson { background:#f2f6fc; color:#17386c; }
+.pt button:where(:not(.catalog-action)).pt-choice,.pt-lesson { display:flex; align-items:center; gap:12px; width:100%; text-align:left; border:1px solid #dce4f4; margin:12px 0; min-height:52px; }
+.pt-lesson { display:block; padding:14px; border-radius:12px; }
+.pt button:where(:not(.catalog-action)).pt-choice[aria-pressed=true],.pt button:where(:not(.catalog-action)).pt-choice:hover { background:#e5edff; border-color:#2563eb; color:#1347be; }
+.pt button:where(:not(.catalog-action)):disabled { opacity:.55; cursor:default; }
+.pt button:where(:not(.catalog-action)):hover:not(:disabled),.pt-lesson:hover { box-shadow:0 0 0 2px #739ef6; }
+.pt-numbers { display:grid; grid-template-columns:repeat(5,1fr); gap:7px; margin:8px 0 14px; }
+.pt-numbers button { padding:7px 0; font-size:.9rem; }
+.pt-numbers .done { background:#d4faeb; color:#076343; }
+.pt-numbers button[aria-current=true] { outline:2px solid #2563eb; }
+.pt blockquote { white-space:pre-line; background:#eef5ff; color:#163560; padding:18px; border-left:4px solid #4282de; margin:16px 0; }
+.pt article:not(.catalog-card) { border-top:1px solid #dce4f4; margin-top:16px; padding-top:16px; }
+.pt label { display:block; margin:10px 0; font-weight:600; }
+.pt input,.pt textarea,.pt select { max-width:100%; padding:9px 12px; font:inherit; font-weight:400; background:var(--s-surface,#fff); border-radius:9px; border:1px solid #bdcce3; }
+.pt .bank input,.pt textarea { display:block; width:100%; }
+.pt-error { color:#be2738; }
+@media(max-width:900px) {
+  .pt-grid,.pt-grid.bank { grid-template-columns:minmax(0,1fr); gap:0; }
+  .pt-top { top:64px; font-size:.82rem; }
+  .pt-row > * { min-width:0; max-width:100%; }
+}
+.s-main.pt { width: 100%; min-width: 0; }
+/* Keep the exam controls in place even when the passage or answers wrap. */
+.pt-exam {
+  --exam-height: clamp(530px, calc(100svh - 245px), 820px);
+  overflow-anchor: none;
+}
+.pt-exam > .pt-panel {
+  height: var(--exam-height);
+  display: grid;
+  gap: 10px;
+  padding: clamp(14px, 1.5vw, 22px);
+  grid-template-columns: minmax(0, 1fr);
+}
+.pt-question {
+  grid-template-rows: auto minmax(0, 1fr) clamp(244px, 32svh, 300px) auto;
+}
+.pt-prompt, .pt-answers, .pt-map {
+  overflow: auto;
+  scrollbar-gutter: stable;
+  padding: 3px;
+}
+.pt-prompt h2, .pt-prompt .pt-row, .pt-prompt blockquote { margin: 0 0 10px; }
+.pt-prompt blockquote { padding: 10px 14px; font-size: .94rem; }
+.pt-answers {
+  display: grid;
+  grid-template-rows: repeat(4, minmax(min-content, 1fr));
+  gap: 8px;
+}
+.pt .pt-answers .pt-choice { margin: 0; padding: 7px 12px; min-height: 48px; }
+.pt-exam aside { grid-template-rows: auto minmax(0, 1fr) auto auto; }
+.pt-exam aside h2, .pt-exam aside p { margin: 0; }
+.pt-exam aside p { font-size: .8rem; }
+.pt-exam .pt-numbers { margin: 4px 0 8px; }
+@media(max-width:900px) {
+  .pt-exam { --exam-height: clamp(525px, calc(100svh - 205px), 740px); }
+  .pt-exam aside.pt-panel { height: auto; }
+  .pt-question { grid-template-rows: auto minmax(0, 1fr) 236px auto; }
+  .pt-question .pt-between { gap: 4px; }
+  .pt-question .pt-between button { padding-inline: 10px; }
+  .pt-prompt h2 { font-size: 1rem; }
+  .pt-prompt .pt-row { gap: 6px; }
+  .pt-prompt .pt-row button { padding: 7px 10px; }
+}
+
+.pt-recommendations h2 { margin-top: 0; }
+/* Keep the assessment itself narrow and give course cards the discovery page width. */
+.s-main.pt:has(.pt-recommendations) { max-width:none; width:100%; }
+.s-main.pt:has(.pt-recommendations) > :not(.pt-recommendations) { max-width:1124px; margin-inline:auto; }
+.pt-panel.pt-recommendations { padding:0; border:0; background:none; box-shadow:none; }
+.pt-recommendations .catalog-grid { margin:16px 0; align-items:start; line-height:1.5; }
+.modal-body .course-hint { background:#f1f6ff; border-radius:10px; padding:.75rem; margin-bottom:1rem; font-size:.86rem; line-height:1.55; color:#264071; }
+.pt-all-courses { display: inline-block; color: #255acc; font-weight: 650; }
+.pt .pt-score-row { flex-wrap: nowrap; margin-top: 12px; }
+.pt-score-row strong { white-space: nowrap; }

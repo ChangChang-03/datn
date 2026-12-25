@@ -1,0 +1,40 @@
+#nen-tang-sinh-vien
+Which introduction describes a field of study?|I study architecture.|I live near campus.|I play chess.|I am nineteen.|Architecture là ngành học.
+When does the lab ___?|open|opens|opened|opening|Sau does dùng động từ nguyên thể.
+Go past the bank and turn right at the gate. Where do you turn?|At the gate|At the bank|Before the bank|Inside the bank|At chỉ vị trí rẽ.
+Visitors may stay up to two hours. Which visit breaks the rule?|Three hours|Thirty minutes|One hour|Two hours|Ba giờ vượt giới hạn hai giờ.
+#lam-viec-nhom
+Jo was going to edit, but Ali will do it instead. Who edits?|Ali|Jo|Both|Nobody|Instead xác nhận thay đổi.
+If the tutor ___ today, we will revise tonight.|replies|replying|replied yesterday|will replied|If loại một dùng hiện tại đơn.
+Attendance rose from 35% to 50%. What is the gain in percentage points?|15|35|50|85|Lấy 50 trừ 35.
+Which suggestion is actionable?|Add one diagram to slide two.|This is bad.|I dislike it.|It feels strange.|Gợi ý nêu hành động và vị trí cụ thể.
+#phan-bien-hoi-thao
+The idea is appealing, yet the cost is unclear. What concern remains?|Cost|Popularity|Location|Attendance|Yet chuyển sang điểm cần xem xét.
+More clicks prove better comprehension. Which assumption needs testing?|Clicks indicate understanding.|Sites can count clicks.|A link exists.|The page is online.|Số lượt nhấp là chỉ số thay thế chưa được xác thực.
+Useful ___ the pilot was, the team needs more data.|as|despite|although that|because of|Đảo tính từ trước as để nhượng bộ.
+Both groups support review. One wants it mandatory. What is disputed?|Compulsion|The existence of review|The date of publication|The reviewer's identity|Mandatory nói về nghĩa vụ.
+#nghe-de-co-ban
+Forty students sit in room fourteen. Which is the room number?|14|40|4|44|Fourteen là 14.
+Pick up your pass downstairs before entering the hall. What comes first?|Getting the pass|Taking a seat|Entering the hall|Leaving the building|Before xác định thứ tự thao tác.
+All tasks except the essay are timed. Which is untimed?|The essay|Every task|No task|The quiz|Except chỉ ngoại lệ.
+A talk scheduled for 11:50 is delayed by twenty minutes. When does it begin?|12:10|11:30|12:20|11:20|Cộng 20 phút và chuyển sang giờ tiếp theo.
+#doc-nghe-nghien-cuu
+The evening group had more experienced students. What could bias a comparison with the morning group?|Prior experience|The name of the report|The paper size|Page numbering|Kinh nghiệm ban đầu có thể chi phối kết quả.
+Of 300 replies, 18 were incomplete. How many complete replies remain?|282|318|300|18|Trừ các phiếu không đủ thông tin.
+The estimate may change. Which adjective fits?|Tentative|Definitive|Immutable|Final|May change chỉ tính tạm thời.
+Which pair measures different outcomes?|Accuracy and speed|Total cost and total cost|Mean age and mean age|Height and height|Tốc độ và độ chính xác đo hai khía cạnh riêng.
+#ngay-dau-di-lam
+Sign the register, then collect your key. What follows signing?|Collecting the key|Calling a taxi|Writing a report|Meeting a client|Then chỉ bước tiếp theo.
+A shift runs from 8 to 4 with a 30-minute unpaid break. How long is paid?|7.5 hours|8.5 hours|8 hours|6 hours|Tám giờ trừ nửa giờ.
+Could you ___ that again?|say|said|saying|says|Động từ sau could ở dạng nguyên thể.
+I sent the draft but still need approval. What is pending?|Approval|Writing the draft|Sending the draft|Starting the draft|Still need cho biết phần còn thiếu.
+#email-hop-truc-tuyen
+A meeting starts at 18:00 UTC. What is the time at UTC plus seven?|01:00 next day|11:00 same day|00:00 same day|23:00 same day|18 cộng 7 bằng 25 giờ.
+The sound is fine but I cannot see your screen. What should you check?|Screen sharing|The microphone|The volume|The speaker cable|Người nghe không nhìn thấy màn hình.
+Could you tell me when ___?|the meeting ends|does the meeting end|ends the meeting|the meeting ending|Câu hỏi gián tiếp giữ trật tự chủ ngữ trước động từ.
+Which action has a clear owner and deadline?|Lan will send the quote by Friday.|Please send it soon.|Someone should call.|We need a quote.|Câu nêu rõ Lan và hạn thứ Sáu.
+#xu-ly-khung-hoang
+A refund can wait. I need my records now. What is urgent?|Access to records|A refund|A discount|A new plan|Now cho biết ưu tiên trước mắt.
+Access failed at 14:45 and returned at 15:20. How long was the disruption?|35 minutes|25 minutes|45 minutes|75 minutes|15 phút đến 15 giờ rồi thêm 20 phút.
+Which statement reports a verified fact without assigning blame?|Three failed transfers were recorded.|The vendor must be careless.|The customer probably caused it.|The team is certainly guilty.|Câu bị động chỉ nêu sự kiện quan sát được.
+We will report at noon, though recovery may take longer. What is guaranteed?|A noon update|Recovery by noon|A refund at noon|A diagnosis before noon|Will report cam kết cập nhật, may để ngỏ thời điểm phục hồi.
